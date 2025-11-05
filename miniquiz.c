@@ -80,10 +80,10 @@ void askQuestion(const char *question, const char *opt1, const char *opt2, const
     scanf("%d", &answer);
 
     if (answer == correct) {
-        printf("✅ Correct! You earn 10 points.\n");
+        printf(" Correct! You earn 10 points.\n");
         *score += 10;  // pointer updates score in main()
     } else {
-        printf("❌ Wrong! Correct answer: ");
+        printf(" Wrong! Correct answer: ");
         switch (correct) {
             case 1: printf("%s\n", opt1); break;
             case 2: printf("%s\n", opt2); break;
